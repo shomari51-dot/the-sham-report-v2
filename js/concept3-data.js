@@ -1,6 +1,33 @@
 window.CONCEPT3_DATA = {
   "stories": [
     {
+      "seq": 42,
+      "title": "Two $100K Guarantees Are Still Ahead at Houston’s Holiday Shootout",
+      "image": "images/houston-holiday-shootout-december-2026.jpg",
+      "alt": "The Sham Report graphic for the Houston Holiday Shootout on December 9–13 and 16–20, with a $200 buy-in and a $100,000 guarantee for each frame.",
+      "url": "houston-holiday-shootout-december-2026.html",
+      "category": "Tournament",
+      "description": "Texas Card House’s two Houston frames each carry a $100,000 guarantee and a $200 buy-in. Here’s how the flights differ.",
+      "date": "December 6, 2026",
+      "author": "The Sham Report"
+    },
+    {
+      "seq": 41,
+      "title": "A Texas Man Said He Won a Cow Playing Poker. The Jury Didn’t Buy It.",
+      "image": "images/texas-poker-cow-dorsey-v-state.jpg",
+      "alt": "Illustration of a cow beside a wooden fence and a playing card on the West Texas prairie.",
+      "url": "texas-poker-cow-dorsey-v-state.html",
+      "category": "Texas Poker",
+      "description": "A 1941 court opinion preserved an unusual defense in a West Texas cattle-theft case.",
+      "date": "December 6, 2026",
+      "author": "The Sham Report",
+      "imageCredit": {
+        "prefix": "Illustration",
+        "author": "The Sham Report",
+        "note": "AI-generated"
+      }
+    },
+    {
       "seq": 40,
       "title": "Patrick's Wall Fell. The Gambling Fight Isn't Over.",
       "image": "images/election-2026-texas-poker-illustration.png",
