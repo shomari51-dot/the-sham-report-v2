@@ -200,7 +200,7 @@ test('public pages remove unverified navigation, social links, mailboxes and fic
  for(const file of ['index.html','news.html','tournaments.html','js/concept3.js','js/concept3-interior.js'])assert.doesNotMatch(read(file),/Reading the structure sheet|Around the Texas tables|The tournament notebook|Behind the broadcast|The weekly structure notebook/);
  for(const file of ['tsr-score-calculator.html','js/concept3-calculator.js']){assert.match(read(file),/Data-Based Structure Analysis/);assert.doesNotMatch(read(file),/Sham[’']s Take/);}
  const context={window:{}};for(const file of ['js/concept3-config.js','js/concept3-data.js','js/concept3-events.js','js/concept3-hosts.js','js/concept3-regrade.js'])vm.runInNewContext(read(file),context);
- assert.equal(context.window.TSR_CONFIG.features.hostedGamesNav,false);assert.equal(context.window.CONCEPT3_DATA.stories.length,39);assert.equal(context.window.CONCEPT3_DATA.articles.length,36);assert.equal(context.window.CONCEPT3_DATA.grades.length,16);assert.equal(context.window.C3_REGRADE.length,20);
+ assert.equal(context.window.TSR_CONFIG.features.hostedGamesNav,false);assert.equal(context.window.CONCEPT3_DATA.stories.length,42);assert.equal(context.window.CONCEPT3_DATA.articles.length,36);assert.equal(context.window.CONCEPT3_DATA.grades.length,17);assert.equal(context.window.C3_REGRADE.length,20);
  for(const host of context.window.C3_HOSTS){assert.equal(host.verified,false);assert.equal(host.status,'Needs Verification');}
  for(const score of [69.8,66,46.6])assert.ok(context.window.C3_EVENTS.some(e=>e.score===score&&e.venue==='Champions Club Houston'&&e.tier===3));
  for(const id of ['editorial-standards','independence','methodology','corrections','contact','score-revisions'])assert.ok(read('about.html').includes('id="'+id+'"'));
@@ -217,11 +217,11 @@ test('public renderers use real articles, correct curve groups and verified host
   return {nodes,context};
  }
  let r=run(['lead-stories','latest-stories','grade-rows','media-rows','preview-newsletter'],['js/concept3-data.js','js/concept3.js']);
- assert.match(r.nodes['grade-rows'].innerHTML,/93.9/);assert.match(r.nodes['grade-rows'].innerHTML,/66/);assert.equal((r.nodes['grade-rows'].innerHTML.match(/<tr>/g)||[]).length,4);assert.doesNotMatch(r.nodes['latest-stories'].innerHTML,/Sample/);
+ assert.match(r.nodes['grade-rows'].innerHTML,/Saddle Up Sunday/);assert.match(r.nodes['grade-rows'].innerHTML,/66/);assert.equal((r.nodes['grade-rows'].innerHTML.match(/<tr>/g)||[]).length,4);assert.doesNotMatch(r.nodes['latest-stories'].innerHTML,/Sample/);
  const filters=['search','date','location','venue','game','type','buyin','sort'].map(k=>'event-'+k);
  r=run([...filters,'event-count','event-rows','event-detail','tournament-filters'],['js/concept3-events.js','js/concept3-regrade.js','js/concept3-interior.js']);
- assert.match(r.nodes['event-rows'].innerHTML,/Saddle Up Sunday \$20K GTD/);assert.match(r.nodes['event-rows'].innerHTML,/Curve 3 — \$400\+ & Multi-Day Series \(v1.1\)/);assert.match(r.nodes['event-rows'].innerHTML,/Real Event Archive/);
- assert.match(r.nodes['event-detail'].innerHTML,/Data-Based Structure Analysis/);assert.doesNotMatch(r.nodes['event-detail'].innerHTML,/Sham[’']s Take/);assert.match(r.nodes['event-detail'].innerHTML,/Methodology v1.1 Regrade Preview/);
+ assert.match(r.nodes['event-rows'].innerHTML,/Saddle Up Sunday \$20K GTD/);assert.match(r.nodes['event-rows'].innerHTML,/Curve 3 — \$400\+ & Multi-Day Series \(v1.1\)/);assert.match(r.nodes['event-rows'].innerHTML,/Past events · Not graded/);
+ assert.match(r.nodes['event-detail'].innerHTML,/Data-Based Structure Analysis/);assert.doesNotMatch(r.nodes['event-detail'].innerHTML,/Sham[’']s Take/);assert.doesNotMatch(r.nodes['event-detail'].innerHTML,/Regrade Preview|staged comparison/);
  r=run(['host-rows','host-detail'],['js/concept3-hosts.js','js/concept3-interior.js']);assert.match(r.nodes['host-rows'].innerHTML,/Verification in Progress/);assert.doesNotMatch(r.nodes['host-rows'].innerHTML,/Rebecca|Aaron/);
  for(const slug of ['the-lodge-raid-first-reaction-march-11-2026','lodge-raid-coverage-tom-dwan-enters-the-chat']){
   r=run(['article-content','main-content'],['js/concept3-data.js','js/concept3-article.js'],'?slug='+slug);
@@ -339,4 +339,32 @@ test('Part 1 through Part 7 Facebook imports (all 33 fixtures) validate, render 
   assert.match(html,/<main id="main-content"/,'<main id="main-content"> required in '+htmlFile);
   assert.match(html,/class="c3-skip" href="#main-content"/,'Skip link required in '+htmlFile);
  }
+});
+test('homepage never repeats a story; every article has its own page and share tags',()=>{
+ const fs=require('node:fs'),vm=require('node:vm');const ctx={window:{}};
+ vm.runInNewContext(fs.readFileSync('js/concept3-data.js','utf8'),ctx);const {stories,articles}=ctx.window.CONCEPT3_DATA;
+ const render=now=>{class D extends Date{constructor(...a){super(...(a.length?a:[now]));}}
+  const nodes=Object.fromEntries(['lead-stories','latest-stories','grade-rows','media-rows'].map(id=>[id,{innerHTML:''}]));
+  const hero={dataset:{expires:'2026-12-20'},classList:{add(){}},innerHTML:'<a href="houston-holiday-shootout-december-2026.html">'};nodes['lead-hero']=hero;
+  const links=s=>[...s.matchAll(/href="([^"#]+\.html)"/g)].map(m=>m[1]);
+  const document={getElementById:id=>nodes[id]||null,querySelectorAll:()=>links(hero.innerHTML).map(h=>({getAttribute:()=>h}))};
+  vm.runInNewContext(fs.readFileSync('js/concept3.js','utf8'),{window:ctx.window,document,Date:D,Intl});
+  return {hero:links(hero.innerHTML),side:links(nodes['lead-stories'].innerHTML),more:links(nodes['latest-stories'].innerHTML)};};
+ for(const now of ['2026-12-06T18:00:00Z','2026-12-25T18:00:00Z']){const r=render(now),all=[...r.hero,...r.side,...r.more];
+  assert.equal(r.side.length,3);assert.equal(r.more.length,3);assert.equal(new Set(all).size,all.length);assert.ok(!all.some(u=>/choctaw|rungood-houston/.test(u)));}
+ assert.ok(!render('2026-12-25T18:00:00Z').hero.includes('houston-holiday-shootout-december-2026.html'));
+ const sitemap=fs.readFileSync('sitemap.xml','utf8');
+ for(const s of stories){assert.ok(fs.existsSync(s.url),s.url);assert.ok(sitemap.includes(s.url),s.url);const h=fs.readFileSync(s.url,'utf8');assert.doesNotMatch(h,/<title>Article/);assert.match(h,/property="og:image" content="https:/);assert.match(h,/application\/ld\+json/);}
+ for(const a of articles)assert.ok(fs.existsSync(a.slug+'.html'),a.slug);
+});
+test('tournaments page puts upcoming events first and drops them after they end',()=>{
+ const fs=require('node:fs'),vm=require('node:vm');
+ const run=now=>{class D extends Date{constructor(...a){super(...(a.length?a:[now]));}}
+  const ids=['search','date','location','venue','game','type','buyin','sort'].map(k=>'event-'+k).concat('event-count','event-rows','event-detail','tournament-filters');
+  const nodes=Object.fromEntries(ids.map(id=>[id,{value:'',innerHTML:'',textContent:''}]));
+  const c={window:{},document:{getElementById:id=>nodes[id]||null},location:{search:''},URLSearchParams,setTimeout,TSREngine:engine,Date:D,Intl};
+  for(const f of ['js/concept3-events.js','js/concept3-interior.js'])vm.runInNewContext(fs.readFileSync(f,'utf8'),c);return nodes;};
+ let n=run('2026-12-06T18:00:00Z');const up=n['event-rows'].innerHTML.split('Past events')[0];
+ assert.ok(up.indexOf('Dec 9–13')>0&&up.indexOf('Dec 9–13')<up.indexOf('Dec 16–20'));assert.match(up,/Saddle Up Sunday/);assert.match(n['event-detail'].innerHTML,/Dec 9–13/);
+ n=run('2026-12-25T18:00:00Z');assert.doesNotMatch(n['event-rows'].innerHTML.split('Past events')[0],/Holiday Shootout/);
 });

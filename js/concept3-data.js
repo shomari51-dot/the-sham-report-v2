@@ -9,7 +9,8 @@ window.CONCEPT3_DATA = {
       "category": "Tournament",
       "description": "Texas Card House’s two Houston frames each carry a $100,000 guarantee and a $200 buy-in. Here’s how the flights differ.",
       "date": "December 6, 2026",
-      "author": "The Sham Report"
+      "author": "The Sham Report",
+      "expires": "2026-12-20"
     },
     {
       "seq": 41,
@@ -30,7 +31,7 @@ window.CONCEPT3_DATA = {
     {
       "seq": 40,
       "title": "Patrick's Wall Fell. The Gambling Fight Isn't Over.",
-      "image": "images/election-2026-texas-poker-illustration.png",
+      "image": "images/election-2026-texas-poker-illustration.jpg",
       "alt": "Election 2026 editorial illustration: four Texas races and the next gambling debate",
       "url": "texas-election-2026-gambling-poker-clubs.html",
       "category": "Legal",
@@ -48,7 +49,8 @@ window.CONCEPT3_DATA = {
       "category": "Tournaments",
       "description": "The WSOP Circuit is in Durant Oct 28 through Nov 9: 18 ring events, a $250K Gargantuan and a $1,700 Main Event with a $1M guarantee, per WSOP.com. Here's the official schedule, the operator's fees, and what July's numbers tell you.",
       "date": "October 29, 2026",
-      "author": "Shomari Williams"
+      "author": "Shomari Williams",
+      "expires": "2026-11-09"
     },
     {
       "seq": 38,
@@ -67,7 +69,8 @@ window.CONCEPT3_DATA = {
       "category": "Tournaments",
       "description": "The WSOP Circuit is in Durant Oct 28 through Nov 9. We ran all 43 events through the TSR Score. Here are the 15 that graded C+ or better, what the grades mean, and where the structures play faster, so you can pick your spots.",
       "date": "October 28, 2026",
-      "author": "Shomari Williams"
+      "author": "Shomari Williams",
+      "expires": "2026-11-09"
     },
     {
       "seq": 37,
@@ -101,31 +104,34 @@ window.CONCEPT3_DATA = {
       "description": "The Golden Expedition at Champions Club Houston features $510K in guarantees and 11 ring events.",
       "date": "October 12, 2026",
       "original_fb_date": "2026-10-12",
-      "author": "Shomari Williams"
+      "author": "Shomari Williams",
+      "expires": "2026-10-18"
     },
     {
       "seq": 34,
       "title": "Wolfgang Flops a Set With Pocket Deuces at Champions Social Club Dallas: How Did He Know Something Was Wrong?",
       "image": "images/2026-10-11_reel-1662206285253519.jpg",
       "alt": "Champions Social Club Dallas hand highlight (October 11, 2026): Wolfgang Poker flops bottom set with pocket deuces (2♠ 2♥) on a 2♣ 8♦ 4♥ board.",
-      "url": "article-template.html?slug=wolfgang-flops-a-set-with-pocket-deuces-champions-social-club-dallas-october-11-2026",
+      "url": "wolfgang-flops-a-set-with-pocket-deuces-champions-social-club-dallas-october-11-2026.html",
       "category": "Players",
       "description": "Holding pocket deuces (2♠ 2♥) on a 2♣ 8♦ 4♥ flop at Champions Social Club in Dallas, Wolfgang Poker hits bottom set — and senses danger on the feature felt.",
       "date": "October 11, 2026",
       "original_fb_date": "2026-10-11",
-      "author": "Shomari Williams"
+      "author": "Shomari Williams",
+      "archive": true
     },
     {
       "seq": 33,
       "title": "Amy vs. JB in a $10.4K Pot: No Backing Down on the $5/$10/$25 Felt at Champions Social Club Dallas",
       "image": "images/2026-10-10_reel-1398989519959467.jpg",
       "alt": "Champions Social Club Dallas stream highlight (October 10, 2026): Amy H locked in during a $10,400 pot against JB on Hand 47 of the $5/$10/$25 game.",
-      "url": "article-template.html?slug=amy-vs-jb-10400-pot-no-backing-down-champions-social-club-dallas-october-10-2026",
+      "url": "amy-vs-jb-10400-pot-no-backing-down-champions-social-club-dallas-october-10-2026.html",
       "category": "Players",
       "description": "Locked in during Hand 47 of the $5/$10/$25 cash-game broadcast at Champions Social Club in Dallas, Amy H goes head-to-head with JB in a $10,400 pot.",
       "date": "October 10, 2026",
       "original_fb_date": "2026-10-10",
-      "author": "Shomari Williams"
+      "author": "Shomari Williams",
+      "archive": true
     },
     {
       "seq": 32,
@@ -144,372 +150,403 @@ window.CONCEPT3_DATA = {
       "title": "We’re Back at It Tonight: Wednesday Night $5/$10 NLH Stream With Hayden Fortini at Champions Dallas",
       "image": "images/2026-10-07_reel-1085303500976218.jpg",
       "alt": "Glazed lamb lollipops from the Champions Social Club kitchen in Dallas, featured in Sham's October 7, 2026 Wednesday night $5/$10 stream preview.",
-      "url": "article-template.html?slug=wednesday-night-5-10-nlh-stream-booth-hayden-fortini-champions-dallas-october-7-2026",
+      "url": "wednesday-night-5-10-nlh-stream-booth-hayden-fortini-champions-dallas-october-7-2026.html",
       "category": "Players",
       "description": "Back in the Champions Social Club Dallas commentary booth with Hayden Fortini for Wednesday night $5/$10 No-Limit Hold'em — plus a look at the kitchen's signature glazed lamb lollipops.",
       "date": "October 7, 2026",
       "original_fb_date": "2026-10-07",
-      "author": "Shomari Williams"
+      "author": "Shomari Williams",
+      "archive": true
     },
     {
       "seq": 30,
       "title": "Kyle Puts Dr. Andy in the Blender: K-J vs. A-4 for a $15,000 Pot at Champions Social Club Dallas",
       "image": "images/2026-10-04_reel-1084950954282668.jpg",
       "alt": "Champions Social Club Dallas stream highlight (October 4, 2026): Dr. Andy (K♥ J♥) in the tank against Kyle (A♥ 4♣) in a $15,000 pot.",
-      "url": "article-template.html?slug=kyle-puts-dr-andy-in-the-blender-kj-vs-a4-15k-pot-champions-social-club-dallas-october-4-2026",
+      "url": "kyle-puts-dr-andy-in-the-blender-kj-vs-a4-15k-pot-champions-social-club-dallas-october-4-2026.html",
       "category": "Players",
       "description": "Dr. Andy holds King-Jack suited (K♥ J♥) against Kyle's Ace-Four (A♥ 4♣) with $15,000 in the middle on the Champions Social Club Dallas livestream — how would you play Andy's hand?",
       "date": "October 4, 2026",
       "original_fb_date": "2026-10-04",
-      "author": "Shomari Williams"
+      "author": "Shomari Williams",
+      "archive": true
     },
     {
       "seq": 29,
       "title": "Spooky Takes 7-2 Up Against Kyle’s Pocket Aces in a Wild $20K Pot on Champions Club Live",
       "image": "images/2026-10-02_reel-1985887152094115.jpg",
       "alt": "Champions Club Live broadcast highlight (October 2, 2026): Spooky raises to $250 in the cutoff with 7♥ 2♦ into Kyle's A♠ A♦ on the button on the way to a $20,000 pot.",
-      "url": "article-template.html?slug=spooky-72-vs-kyle-aa-wild-20k-pot-champions-club-live-october-2-2026",
+      "url": "spooky-72-vs-kyle-aa-wild-20k-pot-champions-club-live-october-2-2026.html",
       "category": "Players",
       "description": "Spooky raises to $250 in the cutoff with seven-deuce offsuit (7♥ 2♦) right into Kyle's pocket aces (A♠ A♦) on the button — setting up a wild $20,000 pot on the Champions Club Live stream.",
       "date": "October 2, 2026",
       "original_fb_date": "2026-10-02",
-      "author": "Shomari Williams"
+      "author": "Shomari Williams",
+      "archive": true
     },
     {
       "seq": 28,
       "title": "In the Booth Tonight With Coach Hayden Fortini: Special $1/$3 Cash-Game Livestream at Champions Social Club",
       "image": "images/2026-09-29_1.jpg",
       "alt": "Champions Social Club $1/$3 cash-game livestream graphic for the September 29, 2026 broadcast with Shomari Williams and Coach Hayden Fortini in the booth.",
-      "url": "article-template.html?slug=in-the-booth-with-coach-hayden-fortini-champions-social-club-1-3-stream-september-29-2026",
+      "url": "in-the-booth-with-coach-hayden-fortini-champions-social-club-1-3-stream-september-29-2026.html",
       "category": "Players",
       "description": "Joining poker coach Hayden Fortini in the Champions Social Club commentary booth for a special $1/$3 cash-game broadcast with live strategy Q&A in the chat.",
       "date": "September 29, 2026",
       "original_fb_date": "2026-09-29",
-      "author": "Shomari Williams"
+      "author": "Shomari Williams",
+      "archive": true
     },
     {
       "seq": 27,
       "title": "The Sham Report Is Getting a Real Home: Building a Full Media Destination for Texas Poker",
       "image": "images/2026-05-13_1.jpg",
       "alt": "Early May 13, 2026 sneak-peek screenshot of The Sham Report web prototype during development.",
-      "url": "article-template.html?slug=the-sham-report-is-getting-a-real-home-texas-poker-media-destination-may-13-2026",
+      "url": "the-sham-report-is-getting-a-real-home-texas-poker-media-destination-may-13-2026.html",
       "category": "Texas Poker",
       "description": "From Facebook dispatches and Substack deep dives to building theshamreport.com from scratch — here is the vision behind ShamGod Media's home for Texas poker news, investigations, player recognition, and room intelligence.",
       "date": "May 13, 2026",
       "original_fb_date": "2026-05-13",
-      "author": "Shomari Williams"
+      "author": "Shomari Williams",
+      "archive": true
     },
     {
       "seq": 26,
       "title": "The Lodge Is Back in Business: Doors Reopen in Round Rock Two Months After the March Raid",
       "image": "images/IMG_3176.jpg",
       "alt": "The Lodge Card Club in Round Rock, Texas, back open for live poker action in May 2026.",
-      "url": "article-template.html?slug=the-lodge-card-club-is-back-in-business-round-rock-reopening-may-12-2026",
+      "url": "the-lodge-card-club-is-back-in-business-round-rock-reopening-may-12-2026.html",
       "category": "Investigation",
       "description": "Two weeks after a Williamson County grand jury declined all proposed charges, Texas's largest poker room officially reopens its doors in Round Rock.",
       "date": "May 12, 2026",
       "original_fb_date": "2026-05-12",
-      "author": "Shomari Williams"
+      "author": "Shomari Williams",
+      "archive": true
     },
     {
       "seq": 25,
       "title": "The City of Dallas Blessed Poker Rooms, Then Spent $500,000 Trying to Shut Them Down — and Lost",
       "image": "images/2026-05-08_1.jpg",
       "alt": "The Sham Report's visual timeline of the \"Dallas Poker Room Certificate of Occupancy Wars\" (May 8, 2026).",
-      "url": "article-template.html?slug=dallas-blessed-poker-rooms-spent-500000-trying-to-shut-them-down-may-8-2026",
+      "url": "dallas-blessed-poker-rooms-spent-500000-trying-to-shut-them-down-may-8-2026.html",
       "category": "Legal",
       "description": "Launching The Sham Report's long-form investigative series with a visual timeline of the Dallas Certificate of Occupancy wars, from initial city approval to the Texas Supreme Court.",
       "date": "May 8, 2026",
       "original_fb_date": "2026-05-08",
-      "author": "Shomari Williams"
+      "author": "Shomari Williams",
+      "archive": true
     },
     {
       "seq": 24,
       "title": "Sit-Down With Isaac Trumbo, President of Champions Group & Knighted Ventures, Ahead of Champions Social Club’s May 14 Soft Opening",
       "image": "images/2026-05-06_1.jpg",
       "alt": "Isaac Trumbo (left), President of Champions Group & Knighted Ventures, and Shomari Williams (right) inside the chess lounge at Champions Social Club in Dallas (May 6, 2026).",
-      "url": "article-template.html?slug=isaac-trumbo-sit-down-champions-social-club-soft-opening-may-6-2026",
+      "url": "isaac-trumbo-sit-down-champions-social-club-soft-opening-may-6-2026.html",
       "category": "Texas Poker",
       "description": "Meeting inside Champions Social Club in Dallas with Isaac Trumbo, President of Champions Group and Knighted Ventures, ahead of the venue's May 14 soft opening.",
       "date": "May 6, 2026",
       "original_fb_date": "2026-05-06",
-      "author": "Shomari Williams"
+      "author": "Shomari Williams",
+      "archive": true
     },
     {
       "seq": 23,
       "title": "PLO Madness at TCH Dallas Draws 187 Entries for $46,750: Why Adding New Formats Builds the Scene",
       "image": "images/2026-05-04_1.jpg",
       "alt": "Texas Card House Dallas tournament announcements on PokerAtlas featuring PLO Madness ($30,000 GTD) and the May 2026 schedule.",
-      "url": "article-template.html?slug=tch-dallas-plo-madness-187-entries-46750-prize-pool-18th-place-may-4-2026",
+      "url": "tch-dallas-plo-madness-187-entries-46750-prize-pool-18th-place-may-4-2026.html",
       "category": "Tournaments",
       "description": "Texas Card House Dallas's $30,000 GTD PLO Madness tournament drew 187 entries for a $46,750 prize pool — where I ran deep to 18th place after a chip-lead pot didn't hold.",
       "date": "May 4, 2026",
       "original_fb_date": "2026-05-04",
-      "author": "Shomari Williams"
+      "author": "Shomari Williams",
+      "archive": true
     },
     {
       "seq": 22,
       "title": "Developing: Austin Poker Chatter Heats Up Ahead of The Lodge Card Club’s Reopening Announcement",
       "image": "images/2026-05-03_1.jpg",
       "alt": "The exterior of The Lodge Card Club in Round Rock, Texas ahead of its May 2026 reopening announcement.",
-      "url": "article-template.html?slug=developing-lodge-card-club-reopening-announcement-rumors-austin-may-3-2026",
+      "url": "developing-lodge-card-club-reopening-announcement-rumors-austin-may-3-2026.html",
       "category": "Investigation",
       "description": "Days after the Williamson County grand jury no-bill, word spread fast through Austin poker circles that an official reopening announcement from The Lodge Card Club could arrive within 24 hours.",
       "date": "May 3, 2026",
       "original_fb_date": "2026-05-03",
-      "author": "Shomari Williams"
+      "author": "Shomari Williams",
+      "archive": true
     },
     {
       "seq": 21,
       "title": "I Have to Play Day 2 Tomorrow, But a 1:00 A.M. Big O Game Just Broke Out at Poker House",
       "image": "images/2026-05-03_reel-1612745596487168.jpg",
       "alt": "1:00 a.m. Big O cash game at Poker House with tall stacks of red $5 and green $25 chips before Day 2 (May 3, 2026).",
-      "url": "article-template.html?slug=big-o-game-broke-out-1am-before-day-2-poker-house-may-3-2026",
+      "url": "big-o-game-broke-out-1am-before-day-2-poker-house-may-3-2026.html",
       "category": "Players",
       "description": "With Day 2 of the $25,000 Guaranteed tournament waiting in the morning, a late-night five-card Big O cash game broke out at 1:00 a.m. at Poker House — and it looked like an all-nighter.",
       "date": "May 3, 2026",
       "original_fb_date": "2026-05-03",
-      "author": "Shomari Williams"
+      "author": "Shomari Williams",
+      "archive": true
     },
     {
       "seq": 20,
       "title": "One Bullet, 210,000 Chips: Bagging Day 2 at Poker House Fort Worth’s $25K GTD and the DFW Weekend Grinder’s Blueprint",
       "image": "images/2026-05-01_1.jpg",
       "alt": "Poker House Fort Worth $25,000 Guaranteed Day 1B survivors leaderboard (May 1, 2026), with Sham bagging 210,000 chips in second place behind flight leader Mark W (304,000).",
-      "url": "article-template.html?slug=one-bullet-210000-chips-bagging-day-2-poker-house-fort-worth-25k-gtd-may-1-2026",
+      "url": "one-bullet-210000-chips-bagging-day-2-poker-house-fort-worth-25k-gtd-may-1-2026.html",
       "category": "Tournaments",
       "description": "I write articles about poker, I play poker, and sometimes I bag Day 2 on a single $130 bullet — locking up 210,000 chips in Flight 1B at Poker House Fort Worth to free up Saturday for DFW's $50K guarantees.",
       "date": "May 1, 2026",
       "original_fb_date": "2026-05-01",
-      "author": "Shomari Williams"
+      "author": "Shomari Williams",
+      "archive": true
     },
     {
       "seq": 19,
       "title": "Whether You Like Doug Polk or Not, The Lodge’s Comeback Is a Historic Win for Texas Poker",
       "image": "images/2026-04-29_1.jpg",
       "alt": "Doug Polk gives a thumbs-up following the Williamson County grand jury decision clearing the way for The Lodge Card Club to reopen (April 29, 2026).",
-      "url": "article-template.html?slug=whether-you-like-doug-polk-or-not-lodge-comeback-win-for-texas-poker-april-29-2026",
+      "url": "whether-you-like-doug-polk-or-not-lodge-comeback-win-for-texas-poker-april-29-2026.html",
       "category": "Opinion",
       "description": "When a Texas card room gets raided, it is usually a death sentence — which is why the Williamson County grand jury's decision clearing the way for The Lodge to reopen and bring its dealers and staff back to work matters for every room in the state.",
       "date": "April 29, 2026",
       "original_fb_date": "2026-04-29",
-      "author": "Shomari Williams"
+      "author": "Shomari Williams",
+      "archive": true
     },
     {
       "seq": 18,
       "title": "KK at It Again: Pocket Kings vs. Pocket Jacks vs. Pocket Eights on the Palace Felt",
       "image": "images/2026-04-28_reel-3148062308729546.jpg",
       "alt": "Three-way pocket-pair showdown (KK vs. JJ vs. 88) on the maroon Palace Poker felt on April 28, 2026.",
-      "url": "article-template.html?slug=kk-at-it-again-kk-vs-jj-vs-88-three-way-all-in-palace-poker-april-28-2026",
+      "url": "kk-at-it-again-kk-vs-jj-vs-88-three-way-all-in-palace-poker-april-28-2026.html",
       "category": "Players",
       "description": "A three-way pocket-pair collision on the maroon Palace Poker felt — Pocket Kings up against Pocket Jacks and Pocket Eights with a pile of red, green, and blue chips in the middle.",
       "date": "April 28, 2026",
       "original_fb_date": "2026-04-28",
-      "author": "Shomari Williams"
+      "author": "Shomari Williams",
+      "archive": true
     },
     {
       "seq": 17,
       "title": "Champions Social Club Just Raised the Bar for the Best-Looking Poker Room in DFW",
       "image": "images/IMG_3745.jpg",
       "alt": "Exterior of Champions Social Club at 17776 Dallas Parkway in Dallas, Texas — the restored former III Forks landmark featuring its signature gold dome and brick facade.",
-      "url": "article-template.html?slug=champions-social-club-first-look-dfw-poker-room-founding-member-april-26-2026",
+      "url": "champions-social-club-first-look-dfw-poker-room-founding-member-april-26-2026.html",
       "category": "Texas Poker",
       "description": "Inside the former III Forks landmark at 17776 Dallas Parkway: a founding member's first look at Champions Social Club, its stained-glass lounge, and how the $800/month membership math compares to hourly seat fees.",
       "date": "April 26, 2026",
       "original_fb_date": "2026-04-26",
-      "author": "Shomari Williams"
+      "author": "Shomari Williams",
+      "archive": true
     },
     {
       "seq": 16,
       "title": "901 Players and $297,330 on the Line: WSOP Circuit Lands in Texas for the First Time at TCH Austin",
       "image": "images/DSC00353.jpg",
       "alt": "Tournament action on the WSOP Circuit / Texas Card House Austin felt (April 22 – May 4, 2026 series).",
-      "url": "article-template.html?slug=wsop-circuit-texas-card-house-austin-901-players-first-lone-star-ring-april-24-2026",
+      "url": "wsop-circuit-texas-card-house-austin-901-players-first-lone-star-ring-april-24-2026.html",
       "category": "Tournaments",
       "description": "The first Lone Star Ring event of the inaugural WSOP Circuit series at Texas Card House Austin drew an insane 901-entry turnout and a $297,330 prize pool — and I'm making the drive down I-35.",
       "date": "April 24, 2026",
       "original_fb_date": "2026-04-24",
-      "author": "Shomari Williams"
+      "author": "Shomari Williams",
+      "archive": true
     },
     {
       "seq": 15,
       "title": "He Won $143,000 at The Lodge. Then They Were Raided the Next Day: Harvey Castro Speaks to The Sham Report",
       "image": "images/2026-04-21_1.jpg",
       "alt": "Broadcast frame from the Lodge Championship Series (LCS) Final Table (Hand 79, 5 of 752 remaining, blinds 50K/100K), where Harvey Castro finished runner-up for $143,336 on March 9, 2026.",
-      "url": "article-template.html?slug=harvey-castro-won-143000-at-the-lodge-raided-next-day-april-21-2026",
+      "url": "harvey-castro-won-143000-at-the-lodge-raided-next-day-april-21-2026.html",
       "category": "Players",
       "description": "23-year-old Flower Mound pro Harvey Castro finished second in the Lodge Championship Series Main Event for $143,336 on March 9 — less than 24 hours before the raid froze his payout check.",
       "date": "April 21, 2026",
       "original_fb_date": "2026-04-21",
-      "author": "Shomari Williams"
+      "author": "Shomari Williams",
+      "archive": true
     },
     {
       "seq": 14,
       "title": "What Is Selective Enforcement? Why Some Texas Poker Rooms Get Raided While Others Stay Open",
       "image": "images/2026-04-20_1.jpg",
       "alt": "Jeopardy!-style game board graphic reading \"WHAT IS SELECTIVE ENFORCEMENT\" accompanying Shomari Williams's April 20, 2026 commentary.",
-      "url": "article-template.html?slug=what-is-selective-enforcement-texas-poker-rooms-april-20-2026",
+      "url": "what-is-selective-enforcement-texas-poker-rooms-april-20-2026.html",
       "category": "Opinion",
       "description": "In Texas, poker rooms operate under the same statute and the same legal gray area — so when one club is raided while others take a pot rake in plain sight, the real question isn't \"was the law broken?\" It's \"why was this room chosen?\"",
       "date": "April 20, 2026",
       "original_fb_date": "2026-04-20",
-      "author": "Shomari Williams"
+      "author": "Shomari Williams",
+      "archive": true
     },
     {
       "seq": 13,
       "title": "Running Good on the Poker House Fort Worth Livestream: Round of Each PLO and Congress",
       "image": "images/2026-03-19_2.jpg",
       "alt": "Deep chip stacks on the Poker House Fort Worth feature table during the March 19, 2026 Round of Each PLO and Congress livestream.",
-      "url": "article-template.html?slug=running-good-poker-house-fort-worth-livestream-plo-congress-march-19-2026",
+      "url": "running-good-poker-house-fort-worth-livestream-plo-congress-march-19-2026.html",
       "category": "Players",
       "description": "Taking a seat on the Poker House Live feature table in Fort Worth for a mixed Round of Each session of Pot-Limit Omaha and 5-Card PLO (Congress) — and stacking up deep.",
       "date": "March 19, 2026",
       "original_fb_date": "2026-03-19",
-      "author": "Shomari Williams"
+      "author": "Shomari Williams",
+      "archive": true
     },
     {
       "seq": 12,
       "title": "When Your Table Selection Is Off: Sitting Down With a Lineup of $5/$10 Crushers",
       "image": "images/2026-03-18_reel-1623841535321868.jpg",
       "alt": "At the $5/$10 table with a lineup of crushers — \"My table selection was a little off this time. A bunch of 5-10 crushers.\" (March 18, 2026).",
-      "url": "article-template.html?slug=table-selection-5-10-crushers-wolfgang-brad-benji-scott-amy-march-18-2026",
+      "url": "table-selection-5-10-crushers-wolfgang-brad-benji-scott-amy-march-18-2026.html",
       "category": "Players",
       "description": "Walking into a $5/$10 session and realizing the lineup includes Wolfgang, Brad, Benji, Scott, and Amy — sometimes the best play at the table is recognizing a stacked lineup.",
       "date": "March 18, 2026",
       "original_fb_date": "2026-03-18",
-      "author": "Shomari Williams"
+      "author": "Shomari Williams",
+      "archive": true
     },
     {
       "seq": 11,
       "title": "Green Beer and Poker on St. Patrick’s Day: Notes From the DFW Felt",
       "image": "images/2026-03-17_2.jpg",
       "alt": "Green beer on the poker table rail during a St. Patrick's Day session in DFW on March 17, 2026.",
-      "url": "article-template.html?slug=green-beer-and-poker-st-patricks-day-dfw-march-17-2026",
+      "url": "green-beer-and-poker-st-patricks-day-dfw-march-17-2026.html",
       "category": "Texas Poker",
       "description": "Checking in from the DFW cash-game tables on St. Patrick's Day with a cold green beer on the rail and chips in play.",
       "date": "March 17, 2026",
       "original_fb_date": "2026-03-17",
-      "author": "Shomari Williams"
+      "author": "Shomari Williams",
+      "archive": true
     },
     {
       "seq": 10,
       "title": "They Sent Undercover Agents to Play $1/$2… and THIS Is What They Came Up With?",
       "image": "images/2026-03-17_1.jpg",
       "alt": "Graphic from coverage of the 22-page search-warrant affidavit at The Lodge Card Club in Round Rock (March 17, 2026).",
-      "url": "article-template.html?slug=tabc-affidavit-undercover-agents-lodge-card-club-march-17-2026",
+      "url": "tabc-affidavit-undercover-agents-lodge-card-club-march-17-2026.html",
       "category": "Opinion",
       "description": "After a nine-month undercover investigation, six covert visits, bank records, the IRS, and a 22-page affidavit at The Lodge in Round Rock, here is how the case stacks up against the 2019 Houston raids.",
       "date": "March 17, 2026",
       "original_fb_date": "2026-03-17",
-      "author": "Shomari Williams"
+      "author": "Shomari Williams",
+      "archive": true
     },
     {
       "seq": 9,
       "title": "Ran Deep at The Shuffle 214: $100K Guaranteed Hand Highlights and a Min-Cash Story",
       "image": "images/2026-03-17_reel-2045881562627473.jpg",
       "alt": "All-in hand highlight from Shuffle 214's $100K Guaranteed series in Dallas: Sham's A♣ K♥ up against K♣ J♥.",
-      "url": "article-template.html?slug=shuffle-214-100k-hand-highlights-ak-vs-kj-all-in-march-17-2026",
+      "url": "shuffle-214-100k-hand-highlights-ak-vs-kj-all-in-march-17-2026.html",
       "category": "Tournaments",
       "description": "Had the table talking deep in Shuffle 214's $100K Guaranteed series — including an all-in clash with Ace-King against King-Jack — before settling for a min-cash and a story worth more than the payout.",
       "date": "March 17, 2026",
       "original_fb_date": "2026-03-17",
-      "author": "Shomari Williams"
+      "author": "Shomari Williams",
+      "archive": true
     },
     {
       "seq": 8,
       "title": "No Affidavit. A Business Shut Down. Assets Frozen. Is This How Due Process Works?",
       "image": "images/2026-03-16_2.jpg",
       "alt": "Doug Polk's public Facebook statement on The Lodge Card Club investigation (March 16, 2026), noting that the search-warrant affidavit had not been given to The Lodge or made public.",
-      "url": "article-template.html?slug=no-affidavit-lodge-card-club-due-process-doug-polk-march-16-2026",
+      "url": "no-affidavit-lodge-card-club-due-process-doug-polk-march-16-2026.html",
       "category": "Opinion",
       "description": "Doug Polk broke his silence on The Lodge Card Club raid with a detail that should concern every Texas poker player: the search-warrant affidavit still hadn't been given to The Lodge or made public.",
       "date": "March 16, 2026",
       "original_fb_date": "2026-03-16",
-      "author": "Shomari Williams"
+      "author": "Shomari Williams",
+      "archive": true
     },
     {
       "seq": 7,
       "title": "When You Speak With Honesty and Compassion, People Feel It: A Nod From Andrew Neeme",
       "image": "images/2026-03-16_1.jpg",
       "alt": "Facebook notification showing Andrew Neeme reacting to Sham's post in JV's Poker Squad on March 16, 2026.",
-      "url": "article-template.html?slug=andrew-neeme-reaction-lodge-coverage-poker-vlogging-pioneer-march-16-2026",
+      "url": "andrew-neeme-reaction-lodge-coverage-poker-vlogging-pioneer-march-16-2026.html",
       "category": "Players",
       "description": "In the middle of the hardest week in The Lodge's history, poker vlogging pioneer and Lodge co-owner Andrew Neeme took a moment to acknowledge our coverage.",
       "date": "March 16, 2026",
       "original_fb_date": "2026-03-16",
-      "author": "Shomari Williams"
+      "author": "Shomari Williams",
+      "archive": true
     },
     {
       "seq": 6,
       "title": "Shuffle 214 $100K Series Recap: Five Bullets, One Min-Cash, and the Truth About Tournament Variance",
       "image": "images/2026-03-14_2.jpg",
       "alt": "Five bullets at $150 each: Sham's Flight 1H entry receipt (Table 10, Seat 8) and starting stack at Shuffle 214 on March 13, 2026.",
-      "url": "article-template.html?slug=shuffle-214-100k-series-recap-five-bullets-tournament-variance-march-2026",
+      "url": "shuffle-214-100k-series-recap-five-bullets-tournament-variance-march-2026.html",
       "category": "Tournaments",
       "description": "Five $150 entries into Shuffle 214's $100K GTD series came back with one $250 min-cash for a -$500 net — and a reminder of why cash games pay the bills.",
       "date": "March 14, 2026",
       "original_fb_date": "2026-03-14",
-      "author": "Shomari Williams"
+      "author": "Shomari Williams",
+      "archive": true
     },
     {
       "seq": 5,
       "title": "Operational Gaps vs. Criminal Intent: The Community Adds Real AML & KYC Context to the Lodge Story",
       "image": "images/2026-03-14_1.jpg",
       "alt": "Reader comments from Jon Waters and Abram Evan Fontana on Sham's March 2026 Facebook thread discussing AML and KYC compliance.",
-      "url": "article-template.html?slug=lodge-raid-community-context-aml-kyc-compliance-march-14-2026",
+      "url": "lodge-raid-community-context-aml-kyc-compliance-march-14-2026.html",
       "category": "Opinion",
       "description": "Readers Jon Waters and Abram Evan Fontana pointed to a crucial distinction in the Lodge investigation: how Texas's unregulated gray area leaves rooms exposed on Anti-Money Laundering and Know Your Customer compliance.",
       "date": "March 14, 2026",
       "original_fb_date": "2026-03-14",
-      "author": "Shomari Williams"
+      "author": "Shomari Williams",
+      "archive": true
     },
     {
       "seq": 4,
       "title": "My Two Cents on The Lodge Situation: Why the Gray Area Is the Real Weapon Against Texas Poker",
       "image": "images/2026-03-13_1.jpg",
       "alt": "At the table in DFW: 'Member of Too Many Social Clubs.'",
-      "url": "article-template.html?slug=lodge-raid-commentary-doug-polk-texas-poker-gray-area-march-13-2026",
+      "url": "lodge-raid-commentary-doug-polk-texas-poker-gray-area-march-13-2026.html",
       "category": "Opinion",
       "description": "Doug Polk became the most visible, politically organized voice pushing for legal clarity in Texas poker — and that context matters when looking at what's happening in Round Rock.",
       "date": "March 13, 2026",
       "original_fb_date": "2026-03-13",
-      "author": "Shomari Williams"
+      "author": "Shomari Williams",
+      "archive": true
     },
     {
       "seq": 3,
       "title": "Lodge Card Club Update: TABC Financial Crimes and the IRS Were Behind the Raid",
       "image": "images/2026-03-12_2.jpg",
       "alt": "The Lodge Card Club in Round Rock, Texas.",
-      "url": "article-template.html?slug=lodge-raid-update-tabc-financial-crimes-irs-march-12-2026",
+      "url": "lodge-raid-update-tabc-financial-crimes-irs-march-12-2026.html",
       "category": "Investigation",
       "description": "TABC confirmed its Financial Crimes Unit, the Williamson County Sheriff's Office, and the IRS executed the search warrant at The Lodge over suspected money laundering and illegal gambling — not a liquor-license check.",
       "date": "March 12, 2026",
       "original_fb_date": "2026-03-12",
-      "author": "Shomari Williams"
+      "author": "Shomari Williams",
+      "archive": true
     },
     {
       "seq": 2,
       "title": "Lodge Raid Coverage: Tom Dwan Enters the Chat",
       "image": "images/2026-03-12_1.jpg",
       "alt": "Tom Dwan (@TomDwan) replies to Doug Polk (@DougPolkVids) on X on March 12, 2026.",
-      "url": "article-template.html?slug=lodge-raid-coverage-tom-dwan-enters-the-chat",
+      "url": "lodge-raid-coverage-tom-dwan-enters-the-chat.html",
       "category": "Investigation",
       "description": "A day after the raid, Tom Dwan jumped into a tense X exchange with Doug Polk — and the story started splitting into two different versions.",
       "date": "March 12, 2026",
       "original_fb_date": "2026-03-12",
-      "author": "Shomari Williams"
+      "author": "Shomari Williams",
+      "archive": true
     },
     {
       "seq": 1,
       "title": "The Lodge Raid: First Reaction (March 11, 2026)",
       "image": "images/The_Lodge_Photo.jpg",
       "alt": "The Lodge Card Club in Round Rock, Texas.",
-      "url": "article-template.html?slug=the-lodge-raid-first-reaction-march-11-2026",
+      "url": "the-lodge-raid-first-reaction-march-11-2026.html",
       "category": "Opinion",
       "description": "My first reaction when news broke that TABC raided The Lodge in Round Rock — before any official statement or confirmed details.",
       "date": "March 11, 2026",
       "original_fb_date": "2026-03-11",
-      "author": "Shomari Williams"
+      "author": "Shomari Williams",
+      "archive": true
     }
   ],
   "reels": [
@@ -537,6 +574,42 @@ window.CONCEPT3_DATA = {
   ],
   "grades": [
     {
+      "event": "Saddle Up Sunday $20K GTD",
+      "venue": "Palace Poker",
+      "score": "50.5",
+      "grade": "A−",
+      "buyin": "$120",
+      "time": "Curve 1 · v1.1",
+      "note": "Every Sunday · source checked Oct 25, 2026"
+    },
+    {
+      "event": "RunGood Monster Stack Opener",
+      "venue": "Champions Club Houston",
+      "score": "69.8",
+      "grade": "B−",
+      "buyin": "$400",
+      "time": "Curve 3 · v1.1",
+      "note": "Past event · October 2026"
+    },
+    {
+      "event": "RunGood Main Event",
+      "venue": "Champions Club Houston",
+      "score": "66.0",
+      "grade": "B−",
+      "buyin": "$600",
+      "time": "Curve 3 · v1.1",
+      "note": "Past event · October 2026"
+    },
+    {
+      "event": "RunGood PokerNews PowerStack",
+      "venue": "Champions Club Houston",
+      "score": "46.6",
+      "grade": "D+",
+      "buyin": "$400",
+      "time": "Curve 3 · v1.1",
+      "note": "Past event · October 2026"
+    },
+    {
       "event": "$2,500 NLH High Roller",
       "venue": "TCH Dallas",
       "score": "93.9",
@@ -553,22 +626,6 @@ window.CONCEPT3_DATA = {
       "time": "Curve 3 · v1.1"
     },
     {
-      "event": "RunGood Monster Stack Opener",
-      "venue": "Champions Club Houston",
-      "score": "69.8",
-      "grade": "B−",
-      "buyin": "$400",
-      "time": "Curve 3 · v1.1"
-    },
-    {
-      "event": "RunGood Main Event",
-      "venue": "Champions Club Houston",
-      "score": "66.0",
-      "grade": "B−",
-      "buyin": "$600",
-      "time": "Curve 3 · v1.1"
-    },
-    {
       "event": "$400 Big Tex Giant Stack",
       "venue": "TCH Dallas",
       "score": "51.4",
@@ -580,14 +637,6 @@ window.CONCEPT3_DATA = {
       "event": "$400 Kick Off",
       "venue": "TCH Dallas",
       "score": "48.2",
-      "grade": "D+",
-      "buyin": "$400",
-      "time": "Curve 3 · v1.1"
-    },
-    {
-      "event": "PokerNews PowerStack",
-      "venue": "Champions Club Houston",
-      "score": "46.6",
       "grade": "D+",
       "buyin": "$400",
       "time": "Curve 3 · v1.1"

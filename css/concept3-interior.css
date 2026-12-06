@@ -37,3 +37,10 @@
 
 /* QA-013: inline links inside paragraphs are underlined and high-contrast */
 .c3-interior p a:not(.c3-button):not(.c3-text-link){text-decoration:underline;color:#ff615a}
+
+/* Grade colors follow the letter: A and B green, C amber, D red. */
+.grade.grade-c,.grade-display.grade-c{color:#ffc24b!important}.grade.grade-d,.grade-display.grade-d{color:#ff6a5e!important}.grade.grade-none{color:#bbb!important}
+.event-row .grade small{display:block;font-size:13px;line-height:1.2}
+@media print{.grade-display.grade-c,.grade-display.grade-d{color:#000!important}}
+#event-filter-box summary{display:none}
+@media(max-width:780px){#event-filter-box summary{display:block;cursor:pointer;border:1px solid #777;padding:13px 16px;font:600 18px var(--c3-heading)}#event-filter-box[open] summary{margin-bottom:16px}}
