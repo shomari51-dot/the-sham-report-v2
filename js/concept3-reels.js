@@ -6,7 +6,7 @@ window.C3_REELS = [
     "title": "AMY vs JB, $10.4K pot",
     "description": "Amy H at the Champions table in a Dallas Stars cap, mid stare-down against JB in a $10.4K pot (Hand 47, $5/$10/$25 at Champions Social Club Dallas).",
     "date": "Oct 10, 2026",
-    "articleUrl": "article-template.html?slug=amy-vs-jb-10400-pot-no-backing-down-champions-social-club-dallas-october-10-2026"
+    "articleUrl": "amy-vs-jb-10400-pot-no-backing-down-champions-social-club-dallas-october-10-2026.html"
   },
   {
     "url": "https://www.facebook.com/reel/1085303500976218/",
@@ -15,7 +15,7 @@ window.C3_REELS = [
     "title": "We&rsquo;re back at it tonight!",
     "description": "Wednesday night $5/$10 No-Limit Hold'em stream at Champions Social Club Dallas with Shomari Williams and Hayden Fortini in the booth.",
     "date": "Oct 7, 2026",
-    "articleUrl": "article-template.html?slug=wednesday-night-5-10-nlh-stream-booth-hayden-fortini-champions-dallas-october-7-2026"
+    "articleUrl": "wednesday-night-5-10-nlh-stream-booth-hayden-fortini-champions-dallas-october-7-2026.html"
   },
   {
     "url": "https://www.facebook.com/reel/1084950954282668/",
@@ -24,7 +24,7 @@ window.C3_REELS = [
     "title": "Kyle puts Dr. Andy in the blender, $15K pot",
     "description": "Dr. Andy's K\u2665 J\u2665 against Kyle's A\u2665 4\u2663 for a $15,000 pot at Champions Social Club, Dallas.",
     "date": "Oct 4, 2026",
-    "articleUrl": "article-template.html?slug=kyle-puts-dr-andy-in-the-blender-kj-vs-a4-15k-pot-champions-social-club-dallas-october-4-2026"
+    "articleUrl": "kyle-puts-dr-andy-in-the-blender-kj-vs-a4-15k-pot-champions-social-club-dallas-october-4-2026.html"
   },
   {
     "url": "https://www.facebook.com/reel/1985887152094115/",
@@ -33,7 +33,7 @@ window.C3_REELS = [
     "title": "Spooky&rsquo;s 72 vs Kyle&rsquo;s AA, 20k pot",
     "description": "Spooky raises to $250 with 7\u2665 2\u2666 into Kyle's pocket aces (A\u2660 A\u2666) in a wild $20,000 pot on Champions Club Live.",
     "date": "Oct 2, 2026",
-    "articleUrl": "article-template.html?slug=spooky-72-vs-kyle-aa-wild-20k-pot-champions-club-live-october-2-2026"
+    "articleUrl": "spooky-72-vs-kyle-aa-wild-20k-pot-champions-club-live-october-2-2026.html"
   },
   {
     "url": "https://www.facebook.com/reel/1612745596487168/",
@@ -42,7 +42,7 @@ window.C3_REELS = [
     "title": "I have to play Day 2 tomorrow",
     "description": "1:00 A.M. at Poker House: a five-card Big O game just broke out the night before Day 2.",
     "date": "May 3, 2026",
-    "articleUrl": "article-template.html?slug=big-o-game-broke-out-1am-before-day-2-poker-house-may-3-2026"
+    "articleUrl": "big-o-game-broke-out-1am-before-day-2-poker-house-may-3-2026.html"
   },
   {
     "url": "https://www.facebook.com/reel/3148062308729546/",
@@ -51,7 +51,7 @@ window.C3_REELS = [
     "title": "KK at it again",
     "description": "Three-way pocket-pair showdown (KK vs. JJ vs. 88) on the maroon Palace Poker felt.",
     "date": "Apr 28, 2026",
-    "articleUrl": "article-template.html?slug=kk-at-it-again-kk-vs-jj-vs-88-three-way-all-in-palace-poker-april-28-2026"
+    "articleUrl": "kk-at-it-again-kk-vs-jj-vs-88-three-way-all-in-palace-poker-april-28-2026.html"
   },
   {
     "url": "https://www.facebook.com/reel/1623841535321868/",
@@ -60,7 +60,7 @@ window.C3_REELS = [
     "title": "Wolfgang, Brad, Benji, Scott, Amy",
     "description": "\u201cMy table selection was a little off this time. A bunch of 5-10 crushers.\u201d Sitting down with Wolfgang, Brad, Benji, Scott, and Amy.",
     "date": "Mar 18, 2026",
-    "articleUrl": "article-template.html?slug=table-selection-5-10-crushers-wolfgang-brad-benji-scott-amy-march-18-2026"
+    "articleUrl": "table-selection-5-10-crushers-wolfgang-brad-benji-scott-amy-march-18-2026.html"
   },
   {
     "url": "https://www.facebook.com/reel/2045881562627473/",
@@ -69,6 +69,6 @@ window.C3_REELS = [
     "title": "Ran deep at The Shuffle 214",
     "description": "Shuffle 214 $100K Guaranteed hand highlights: A\u2663 K\u2665 against K\u2663 J\u2665, all in. Min-cash secured, and the story was worth way more than the payout.",
     "date": "Mar 17, 2026",
-    "articleUrl": "article-template.html?slug=shuffle-214-100k-hand-highlights-ak-vs-kj-all-in-march-17-2026"
+    "articleUrl": "shuffle-214-100k-hand-highlights-ak-vs-kj-all-in-march-17-2026.html"
   }
 ];

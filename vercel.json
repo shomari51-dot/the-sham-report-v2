@@ -1,6 +1,18 @@
 {
   "redirects": [
     {
+      "source": "/article-template.html",
+      "has": [
+        {
+          "type": "query",
+          "key": "slug",
+          "value": "(?<slug>[a-z0-9-]+)"
+        }
+      ],
+      "destination": "/:slug.html",
+      "permanent": true
+    },
+    {
       "source": "/wsop-circuit-choctaw-durant-dfw-guide-2026",
       "destination": "/wsop-circuit-choctaw-durant-dfw-guide-2026.html",
       "statusCode": 301
