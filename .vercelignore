@@ -3,6 +3,7 @@
 /tests
 /scripts
 /content
+/.agents
 *.md
 .env
 .env.*
