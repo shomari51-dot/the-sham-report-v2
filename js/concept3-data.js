@@ -1,6 +1,22 @@
 window.CONCEPT3_DATA = {
   "stories": [
     {
+      "seq": 43,
+      "title": "You bagged in a Texas poker tournament. Now what?",
+      "image": "images/tsr-bagging-day-2-illustration.jpg",
+      "alt": "Red, cream and black poker chip stacks in a clear tournament bag on dark felt.",
+      "url": "you-bagged-in-a-texas-poker-tournament-now-what.html",
+      "category": "Tournament",
+      "description": "What to check after bagging chips in a Texas poker tournament, from the Day 2 restart and payout line to the rules for playing another flight.",
+      "date": "December 11, 2026",
+      "author": "The Sham Report",
+      "imageCredit": {
+        "prefix": "Illustration",
+        "author": "The Sham Report",
+        "note": "AI-generated"
+      }
+    },
+    {
       "seq": 42,
       "title": "Two $100K Guarantees Are Still Ahead at Houston’s Holiday Shootout",
       "image": "images/houston-holiday-shootout-december-2026.jpg",
